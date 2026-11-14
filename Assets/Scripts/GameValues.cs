@@ -1,6 +1,4 @@
-﻿using System.Collections;
-using System.Collections.Generic;
-using UnityEngine;
+﻿using UnityEngine;
 
 public class GameValues : MonoBehaviour
 {
@@ -14,10 +12,10 @@ public class GameValues : MonoBehaviour
 	static public bool isLeaderAlive;
 
 	static public int speed;
-	static public int speedObserver;
-	static public int speedBaby;
-	static public int speedFull;
-	static public int speedAlumni;
-	static public int jumpForce;
+    static public int speedObserver = GameBalance.SpeedObserver;
+    static public int speedBaby = GameBalance.SpeedBaby;
+    static public int speedFull = GameBalance.SpeedFull;
+    static public int speedAlumni = GameBalance.SpeedAlumni;
+    static public int jumpForce = GameBalance.JumpForce;
 	static public int gravity;
 }
