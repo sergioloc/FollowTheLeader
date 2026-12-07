@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 8ee7de1321f21c14a8cad46837065ce2
+guid: 76a4cacfc8804244baffa0343f591aae
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -3324135257121790185
-    second: FTL-Icon-White-Big_0
+      213: 7275675567451160527
+    second: FTL-Icon_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -113,13 +113,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: FTL-Icon-White-Big_0
+      name: FTL-Icon_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 2290
-        height: 2290
+        width: 1080
+        height: 1080
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -128,8 +128,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: 71767ed789c4ed1d0800000000000000
-      internalID: -3324135257121790185
+      spriteID: fcf3ae2616468f460800000000000000
+      internalID: 7275675567451160527
       vertices: []
       indices: 
       edges: []
@@ -148,7 +148,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      FTL-Icon-White-Big_0: -3324135257121790185
+      FTL-Icon_0: 7275675567451160527
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
